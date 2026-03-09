@@ -1,0 +1,24 @@
+# scientific calculation libs
+numpy 
+scipy 
+pandas 
+scikit-learn 
+matplotlib 
+seaborn 
+jupyterlab 
+ipykernel
+
+# nlp packages
+nltk 
+spacy 
+gensim
+sentence-transformers
+bertopic
+umap-learn 
+transformers 
+torch
+tqdm
+wordcloud
+tabulate
+tensorflow 
+tensorflow-hub
